@@ -1,7 +1,7 @@
 {
- "name": "COASCO Kanda ya Mbeya — Ukaguzi na Ada",
- "short_name": "COASCO",
- "description": "Ufuatiliaji wa ukaguzi na ada — COASCO Kanda ya Mbeya",
+ "name": "COMAF — COASCO Mbeya Audit Follow-up",
+ "short_name": "COMAF",
+ "description": "COMAF: Ufuatiliaji wa ukaguzi na ada — COASCO Kanda ya Mbeya",
  "lang": "sw",
  "start_url": "./",
  "scope": "./",
